@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+/*
+VOICE: calm, confident fintech product film
+IDEA: a treasury desk at night — chaos resolved into one clear plan
+PICTURE: real CapitalPilot screens, framed and zoomed onto what matters
+COLOUR/TYPE: charcoal #0b0d10, blue #4c8dff, alert red #f2555a, amber #f0b429; Inter
+LAYOUT: full-bleed 1920x1080, one idea per beat, caption chip low centre
+*/
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#0b0d10;font-family:Inter,system-ui,sans-serif;color:#e6e8eb}
+.s{position:absolute;inset:0;opacity:0}
+.c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.glow{position:absolute;inset:0;background:radial-gradient(1100px 600px at 50% 45%,rgba(76,141,255,.16),transparent 70%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(900px 600px at 50% 50%,#000,transparent)}
+.kick{font-size:30px;letter-spacing:.02em;color:#8a93a2;font-weight:500}
+.big{font-size:168px;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.h{font-size:76px;font-weight:650;letter-spacing:-.03em;line-height:1.08}
+.win{position:absolute;border:1px solid #2f3540;background:#14171c;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden}
+.win .bar{height:38px;background:#191d23;border-bottom:1px solid #252a32;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:15px;color:#8a93a2}
+.dot{width:10px;height:10px;border-radius:50%;background:#2f3540}
+.alert{display:flex;align-items:center;gap:26px;width:1080px;padding:30px 38px;border-radius:16px;border:1px solid rgba(242,85,90,.35);background:rgba(242,85,90,.07);margin:12px 0;text-align:left}
+.alert b{font-size:40px;font-weight:650}
+.alert span{font-size:24px;color:#a8b0bd;display:block;margin-top:4px}
+.ico{width:64px;height:64px;border-radius:14px;display:grid;place-items:center;font-size:36px;font-weight:700;flex:none}
+.view{position:absolute;inset:0;overflow:hidden;background:#0b0d10}
+.view img{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.frame{position:absolute;left:110px;top:70px;width:1700px;height:956px;border-radius:18px;overflow:hidden;border:1px solid #2f3540;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.frame img{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.cap{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);padding:16px 30px;border-radius:999px;background:rgba(11,13,16,.86);border:1px solid #2f3540;font-size:34px;font-weight:600;white-space:nowrap;backdrop-filter:blur(6px)}
+.cap i{font-style:normal;color:#9cc0ff}
+.ring{position:absolute;border:3px solid #4c8dff;border-radius:14px;box-shadow:0 0 0 9999px rgba(5,7,10,.45),0 0 40px rgba(76,141,255,.55)}
+.logo{display:flex;align-items:center;gap:34px}
+.mark{width:132px;height:132px;border-radius:32px;background:rgba(76,141,255,.14);border:1px solid rgba(76,141,255,.4);display:grid;place-items:center}
+.word{font-size:118px;font-weight:700;letter-spacing:-.04em}
+.tag{margin-top:34px;font-size:40px;color:#8a93a2;font-weight:500}
+.tag em{font-style:normal;color:#e6e8eb}
+.pills{display:flex;gap:18px;margin-top:46px}
+.pill{padding:14px 26px;border-radius:999px;border:1px solid #2f3540;background:#14171c;font-size:26px;color:#c9ced6}
+.demo{position:absolute;right:36px;top:30px;font-size:18px;letter-spacing:.08em;color:#f0b429;border:1px solid rgba(240,180,41,.4);background:rgba(240,180,41,.08);padding:8px 14px;border-radius:8px;font-weight:600}
+.pc{width:440px;padding:36px 34px;border-radius:18px;border:1px solid #2f3540;background:#14171c;text-align:left}.pc b{display:block;font-size:34px;font-weight:650;margin-top:14px}.pc span{display:block;font-size:22px;color:#a8b0bd;margin-top:10px;line-height:1.4}.pn{font-size:20px;color:#4c8dff;font-weight:600}
+.mail{position:absolute;width:520px;height:64px;border:1px solid #2f3540;background:#14171c;border-radius:10px;display:flex;align-items:center;gap:14px;padding:0 18px;font-size:19px;color:#a8b0bd;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.mail b{color:#e6e8eb;font-weight:600}
+</style></head>
+<body>
+
+<!-- S1 hook -->
+<div class="s" id="s1"><div class="grid"></div><div class="glow"></div>
+  <div class="c"><div class="kick" id="s1k">One supplier payment</div><div class="big" id="amt">€0</div><div class="kick" id="s1d" style="margin-top:14px;color:#c9ced6">Due next week</div></div>
+</div>
+
+<!-- S2 chaos -->
+<div class="s" id="s2"><div class="grid"></div>
+  <div class="win" id="w1" style="left:150px;top:150px;width:760px;height:470px"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i>&nbsp; Bank portal · Payments · Session expired</div>
+    <div style="padding:34px;font-size:22px;color:#8a93a2;line-height:2">Debit account ▾<br>Beneficiary ▾<br>Amount limit exceeded — contact your relationship manager<br><span style="color:#f2555a">Error 4021: Instruction rejected</span></div></div>
+  <div class="win" id="w2" style="left:860px;top:110px;width:900px;height:520px"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i>&nbsp; cash_forecast_FINAL_v7 (2).xlsx</div>
+    <div id="cells" style="display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:#252a32;margin:0"></div></div>
+  <div id="mails"></div>
+  <div class="cap" id="c2">Bank portals · spreadsheets · <i id="mc">0</i> emails</div>
+</div>
+
+<!-- S3 alerts -->
+<div class="s" id="s3"><div class="grid"></div>
+  <div class="c">
+    <div class="alert" id="a1"><div class="ico" style="background:rgba(242,85,90,.15);color:#f2555a">!</div><div><b>Bank limit: €1,000,000</b><span>The payment is 4.2× over the per-transaction limit</span></div></div>
+    <div class="alert" id="a2"><div class="ico" style="background:rgba(240,180,41,.15);color:#f0b429">↓</div><div><b>Account short in 10 days</b><span>Payroll and tax fall due right after the payment</span></div></div>
+    <div class="alert" id="a3"><div class="ico" style="background:rgba(138,147,162,.15);color:#c9ced6">?</div><div><b>Paperwork unchecked</b><span>Invoice, contract terms and counterparty screening</span></div></div>
+  </div>
+</div>
+
+<!-- S4 stakes -->
+<div class="s" id="s4"><div class="glow" style="background:radial-gradient(1000px 600px at 50% 50%,rgba(242,85,90,.10),transparent 70%)"></div>
+  <div class="c"><div class="h" id="t4a">Get it wrong: <span style="color:#f2555a">real money lost.</span></div><div class="h" id="t4b" style="margin-top:18px">Get it late: <span style="color:#f0b429">supply stops.</span></div></div>
+</div>
+
+<!-- S5 logo -->
+<div class="s" id="s5"><div class="grid"></div><div class="glow"></div>
+  <div class="c"><div class="logo" id="lg"><div class="mark"><svg viewBox="0 0 24 24" width="78" height="78" fill="none" stroke="#4c8dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18 L10 8 L14 13 L20 5"/><circle cx="20" cy="5" r="1.6" fill="#4c8dff"/></svg></div><div class="word">CapitalPilot</div></div>
+  <div class="tag" id="lt">Your financial operations agent</div></div>
+</div>
+
+<!-- S6+ product screens -->
+<div class="s" id="sv"><div class="view"><img id="vimg" src="shots/01_home.jpg"><img id="vimg2" src="shots/01_home.jpg" style="opacity:0"></div><div class="ring" id="ring" style="opacity:0"></div><div class="cap" id="vcap"></div></div>
+
+<!-- T1 -->
+<div class="s" id="t1"><div class="grid"></div><div class="glow"></div>
+  <div class="c"><div class="kick" id="t1a">Not just payments</div><div class="h" id="t1b" style="margin-top:18px">One conversation.<br><span style="color:#9cc0ff">Every financial operation.</span></div></div>
+</div>
+<!-- T2 pillars -->
+<div class="s" id="t2"><div class="grid"></div><div class="glow"></div>
+  <div class="c"><div class="h" style="font-size:64px">Built for money that matters</div>
+  <div style="display:flex;gap:28px;margin-top:56px">
+    <div class="pc" id="p1"><div class="pn">01</div><b>Every number traceable</b><span>Calculated, not guessed — with the assumptions shown</span></div>
+    <div class="pc" id="p2"><div class="pn">02</div><b>Humans approve</b><span>Nothing sensitive moves without the right sign-off</span></div>
+    <div class="pc" id="p3"><div class="pn">03</div><b>Works with any bank</b><span>Each bank's own limits, formats and rules respected</span></div>
+  </div></div>
+</div>
+<!-- T3 who -->
+<div class="s" id="t3"><div class="grid"></div>
+  <div class="c"><div class="kick">Who it's for</div><div class="h" style="margin-top:16px">Anyone moving serious money</div>
+  <div class="pills" id="wp" style="flex-wrap:wrap;justify-content:center;max-width:1500px"><div class="pill">Treasury teams</div><div class="pill">CFOs & finance teams</div><div class="pill">Importers & exporters</div><div class="pill">Growing businesses</div><div class="pill">Banks & financial institutions</div></div></div>
+</div>
+
+<!-- S11 end -->
+<div class="s" id="s11"><div class="grid"></div><div class="glow"></div>
+  <div class="c"><div class="logo" id="elg" style="transform:scale(.6);margin-bottom:10px"><div class="mark"><svg viewBox="0 0 24 24" width="78" height="78" fill="none" stroke="#4c8dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18 L10 8 L14 13 L20 5"/><circle cx="20" cy="5" r="1.6" fill="#4c8dff"/></svg></div><div class="word">CapitalPilot</div></div><div class="h" id="e1">Describe the problem.</div><div class="h" id="e2" style="color:#9cc0ff;margin-top:10px">CapitalPilot gets it done.</div>
+  <div class="pills" id="e3"><div class="pill">High-value payments</div><div class="pill">Loans</div><div class="pill">Liquidity</div><div class="pill">FX</div><div class="pill">Compliance & approvals</div></div></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const out=x=>1-Math.pow(1-cl(x),3);
+const win=(t,a,b,f=.35)=>cl((t-a)/f)*cl((b-t)/f);
+// mails + cells
+const subj=["RE: RE: FW: Rheinwerk payment","Limit exception?","Updated cash forecast","Who approves >€1M?","Invoice RW-2026-1187","URGENT: wire cut-off","RE: bank details changed?","Approval chain","FX rate for EUR funding","Sanctions check pending"];
+let mh="";for(let i=0;i<10;i++){mh+=`<div class="mail" id="m${i}" style="left:${240+((i*173)%1180)}px;top:${520+((i*97)%380)}px"><b>✉</b><b>${subj[i]}</b></div>`}$("mails").innerHTML=mh;
+let ch="";for(let i=0;i<54;i++){const v=i%6==0?["Payroll","Tax","Rheinwerk","Lumora","Freight","Loan","Receipts","Buffer","Total"][Math.floor(i/6)]:(i%7==3?"#REF!":(1000+((i*7919)%9000)).toLocaleString("en-US"));ch+=`<div style="background:#14171c;padding:12px 14px;font-size:18px;color:${v=="#REF!"?"#f2555a":"#a8b0bd"};font-family:'JetBrains Mono',monospace">${v}</div>`}$("cells").innerHTML=ch;
+
+// product shots: [start,end,img,from{s,x,y},to{s,x,y},caption,ring?]
+// x,y = top-left of the visible window in screenshot pixels
+const SH=[
+ [23.59,25.0,"01_home",{s:1,x:0,y:0},{s:1.06,x:60,y:30},"Describe it in <i>plain language</i>"],
+ [25.0,26.59,"03_typed",{s:1.35,x:170,y:520},{s:1.45,x:230,y:560},"Describe it in <i>plain language</i>"],
+ [26.59,29.2,"05_questions",{s:1.25,x:250,y:60},{s:1.3,x:300,y:120},"Finds the <i>supplier and the invoice</i>"],
+ [29.2,31.6,"07_ready",{s:1.6,x:1160,y:140},{s:1.6,x:1160,y:170},"Checks the <i>bank limit</i>",null],
+ [31.6,34.87,"07_ready",{s:1.65,x:1170,y:560},{s:1.7,x:1175,y:590},"A limit exception — <i>not a split payment</i>",null],
+ [34.87,37.2,"08_panel_0",{s:1.5,x:1165,y:420},{s:1.55,x:1170,y:470},"Spots the <i>cash shortfall</i> before it happens"],
+ [37.2,39.2,"08_panel_1",{s:1.6,x:1165,y:330},{s:1.62,x:1170,y:350},"Screens the <i>counterparty</i>"],
+ [39.2,41.22,"11_approvals",{s:1.5,x:250,y:40},{s:1.55,x:260,y:50},"Lines up the <i>right approvers</i>"],
+ [41.22,42.9,"13_approved",{s:1.5,x:250,y:40},{s:1.55,x:260,y:50},"Your CFO <i>approves</i>"],
+ [42.9,44.70,"09_files",{s:1.55,x:1160,y:100},{s:1.6,x:1165,y:110},"The <i>payment file</i> is ready"],
+ [44.70,46.8,"14_loans",{s:1.3,x:1150,y:60},{s:1.38,x:1160,y:90},"Compares <i>loan offers</i>"],
+ [46.8,48.9,"15_treasury_b",{s:1.3,x:1150,y:60},{s:1.38,x:1160,y:80},"Forecasts <i>liquidity</i>"],
+ [48.9,51.04,"16_fx",{s:1.3,x:1150,y:60},{s:1.38,x:1160,y:90},"Prices <i>currency conversions</i>"],
+ [54.5,58.8,"14_loans",{s:1.45,x:1150,y:120},{s:1.5,x:1160,y:140},"Three lenders. <i>One clear answer.</i>"],
+ [58.8,63.0,"21_loans_0",{s:1.5,x:1150,y:120},{s:1.55,x:1160,y:150},"The lowest headline rate <i>isn't the cheapest</i>"],
+ [63.0,67.3,"15_treasury",{s:1.45,x:1150,y:120},{s:1.5,x:1160,y:150},"Every account, every bank — <i>one view</i>"],
+ [67.3,72.0,"15_treasury_b",{s:1.45,x:1150,y:300},{s:1.5,x:1160,y:330},"A shortfall flagged <i>two weeks early</i>"],
+ [72.0,76.0,"16_fx",{s:1.45,x:1150,y:100},{s:1.5,x:1160,y:130},"€2M into dollars, <i>priced in seconds</i>"],
+ [76.0,80.0,"16_fx_b",{s:1.45,x:1150,y:250},{s:1.5,x:1160,y:280},"The best quote saves <i>over $9,000</i>"],
+ [80.0,88.0,"17_dashboard",{s:1.0,x:0,y:0},{s:1.2,x:250,y:60},"The whole company, <i>at a glance</i>"],
+ [88.0,92.0,"18_xml",{s:1.45,x:300,y:380},{s:1.5,x:320,y:400},"Bank-ready <i>payment files</i>"],
+ [92.0,96.0,"20_audit",{s:1.35,x:300,y:60},{s:1.4,x:320,y:80},"Every action on a <i>tamper-evident audit trail</i>"],
+ [96.0,100.0,"19_skills",{s:1.3,x:250,y:60},{s:1.35,x:270,y:80},"Specialized skills, <i>working together</i>"],
+];
+const XF=.28;
+function shotState(t){
+  for(let i=0;i<SH.length;i++){const [a,b,img,f,to]=SH[i];if(t>=a&&t<b){const p=ease((t-a)/(b-a));const sc=f.s+(to.s-f.s)*p;return{i,img,s:sc,x:cl(f.x+(to.x-f.x)*p,0,1920-1920/sc),y:cl(f.y+(to.y-f.y)*p,0,1080-1080/sc)}}}
+  return null;
+}
+function place(el,st){el.src="shots/"+st.img+".jpg";el.style.transform=`scale(${st.s}) translate(${-st.x}px,${-st.y}px)`}
+function render(t){
+  $("s1").style.opacity=win(t,0,4.36,.3);
+  const p1=out((t-.3)/2.2);$("amt").textContent="€"+Math.round(4200000*p1).toLocaleString("en-US");
+  $("amt").style.transform=`scale(${.92+.08*out(t/1.2)})`;$("s1d").style.opacity=cl((t-2.2)/.4);
+  $("s2").style.opacity=win(t,4.36,9.85,.3);
+  const t2=t-4.36;$("w1").style.transform=`translate(${-20*t2}px,${8*t2}px) rotate(-2deg)`;$("w2").style.transform=`translate(${14*t2}px,${-6*t2}px) rotate(1.5deg)`;
+  for(let i=0;i<10;i++){const k=cl((t2-.3-i*.38)/.3);$("m"+i).style.opacity=k;$("m"+i).style.transform=`translateY(${(1-k)*40}px) rotate(${(i%3-1)*2}deg)`}
+  $("mc").textContent=Math.min(40,Math.max(0,Math.round((t2-.3)*9)));
+  $("s3").style.opacity=win(t,9.85,16.46,.3);
+  [[ "a1",10.0],["a2",12.1],["a3",14.0]].forEach(([id,s])=>{const k=out((t-s)/.45);$(id).style.opacity=k;$(id).style.transform=`translateX(${(1-k)*-60}px)`});
+  $("s4").style.opacity=win(t,16.46,22.02,.3);
+  $("t4a").style.opacity=out((t-16.7)/.5);$("t4b").style.opacity=out((t-19.3)/.5);
+  $("s5").style.opacity=win(t,22.02,23.59,.25);
+  const k5=out((t-22.05)/.6);$("lg").style.transform=`scale(${.86+.14*k5})`;$("lg").style.opacity=k5;$("lt").style.opacity=out((t-22.6)/.5);
+  // product
+  const vv=Math.max(win(t,23.59,51.04,.25),win(t,54.5,100,.3));$("sv").style.opacity=vv;
+  const st=shotState(t);
+  if(st){
+    place($("vimg"),st);
+    const [a,b,,,,cap,ring]=SH[st.i];
+    const prev=SH[st.i-1];
+    if(prev&&t-a<XF&&prev[1]===a){const ps={img:prev[2],s:prev[4].s,x:cl(prev[4].x,0,1920-1920/prev[4].s),y:cl(prev[4].y,0,1080-1080/prev[4].s)};place($("vimg2"),ps);$("vimg2").style.opacity=1-(t-a)/XF}else $("vimg2").style.opacity=0;
+    $("vcap").innerHTML=cap;
+    const capChange=!prev||prev[5]!==cap;$("vcap").style.opacity=capChange?cl((t-a)/.25):1;
+    if(ring){const [rx,ry,rw,rh]=ring;const sx=(rx-st.x)*st.s,sy=(ry-st.y)*st.s;const r=$("ring");r.style.left=sx+"px";r.style.top=sy+"px";r.style.width=rw*st.s+"px";r.style.height=rh*st.s+"px";r.style.opacity=cl((t-a-.5)/.3)*cl((b-t)/.2)}
+    else $("ring").style.opacity=0;
+  }
+  $("t1").style.opacity=win(t,51.04,54.5,.3);$("t1a").style.opacity=out((t-51.2)/.4);$("t1b").style.opacity=out((t-51.9)/.5);
+  $("t2").style.opacity=win(t,100,104.2,.3);["p1","p2","p3"].forEach((id,i)=>{const k=out((t-100.4-i*.7)/.5);$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  $("t3").style.opacity=win(t,104.2,110,.3);[...$("wp").children].forEach((el,i)=>{const k=out((t-105-i*.45)/.4);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*20}px)`});
+  $("s11").style.opacity=cl((t-110)/.4);
+  const ke=out((t-110.1)/.7);$("elg").style.opacity=ke;$("elg").style.transform=`scale(${.52+.08*ke})`;
+  $("e1").style.opacity=out((t-110.9)/.5);$("e2").style.opacity=out((t-112)/.5);$("e3").style.opacity=out((t-113.2)/.6);
+  $("e3").style.transform=`translateY(${(1-out((t-113.2)/.6))*20}px)`;
+}
+window.render=render;render(0);
+</script>
+</body></html>
